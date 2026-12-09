@@ -21,7 +21,7 @@
 //! ### Install dependencies
 //!
 //! - [Rust](https://rust-lang.org/): v1.88.0 or later
-//! - [tpm2-tss](https://github.com/tpm2-software/tpm2-tss): v4.2.0 or later (C library)
+//! - [tpm2-tss](https://github.com/tpm2-software/tpm2-tss): v4.2.3 or later (C library)
 //!
 //! Install the latest Rust toolchain:
 //!
@@ -49,7 +49,7 @@
 //! # Clone latest main and build
 //! git clone --filter=blob:none https://github.com/tpm2-software/tpm2-tss
 //! cd tpm2-tss
-//! git checkout 506c5e6db0c8514f321dc16a0da2580483f3df04   # tag: 4.2.0
+//! git checkout b2d9cc978cd12e6b3782025273e98df8206af278   # tag: 4.2.3
 //! ./bootstrap
 //! ./configure --prefix=/usr \
 //!     --disable-fapi --disable-weakcrypto --disable-integration
